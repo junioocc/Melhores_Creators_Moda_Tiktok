@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Melhores Creators do TikTok de Roupa Feminina</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --black: #0a0a0a;
+    --dark: #111111;
+    --card: #161616;
+    --gold: #c9a84c;
+    --gold-light: #e2c07a;
+    --gold-dim: rgba(201,168,76,0.15);
+    --white: #f5f0e8;
+    --muted: #8a8070;
+    --pink: #e8b4b8;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    overflow-x: hidden;
+  }
+
+  /* ── NOISE OVERLAY ── */
+  body::before {
+    content: '';
+    position: fixed; inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 1000;
+    opacity: 0.4;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -30%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 700px;
+    height: 700px;
+    background: radial-gradient(circle, rgba(201,168,76,0.12) 0%, transparent 65%);
+    pointer-events: none;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    opacity: 0.4;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--gold-dim);
+    border: 1px solid rgba(201,168,76,0.3);
+    color: var(--gold-light);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 8px 20px;
+    border-radius: 100px;
+    margin-bottom: 40px;
+    animation: fadeDown 0.8s ease both;
+  }
+
+  .badge::before { content: '✦'; font-size: 9px; }
+
+  .hero-eyebrow {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: clamp(16px, 3vw, 22px);
+    color: var(--gold);
+    letter-spacing: 0.08em;
+    margin-bottom: 16px;
+    animation: fadeDown 0.9s ease 0.1s both;
+  }
+
+  .hero-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(44px, 8vw, 96px);
+    font-weight: 300;
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+    margin-bottom: 16px;
+    animation: fadeDown 1s ease 0.2s both;
+  }
+
+  .hero-title em {
+    font-style: italic;
+    color: var(--gold-light);
+  }
+
+  .hero-title strong {
+    font-weight: 600;
+    display: block;
+  }
+
+  .hero-sub {
+    font-size: clamp(14px, 2vw, 17px);
+    color: var(--muted);
+    max-width: 540px;
+    line-height: 1.8;
+    margin-bottom: 52px;
+    animation: fadeDown 1s ease 0.35s both;
+  }
+
+  .hero-cta-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    animation: fadeDown 1s ease 0.45s both;
+  }
+
+  .btn-primary {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--gold), #a87d28);
+    color: #0a0a0a;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 18px 52px;
+    border-radius: 2px;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s, filter 0.2s;
+    box-shadow: 0 0 40px rgba(201,168,76,0.25);
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.08);
+    box-shadow: 0 8px 50px rgba(201,168,76,0.4);
+  }
+
+  .hero-guarantee {
+    font-size: 12px;
+    color: var(--muted);
+    letter-spacing: 0.05em;
+  }
+
+  .hero-guarantee span { color: var(--gold); }
+
+  /* scrolling ticker */
+  .ticker-wrap {
+    width: 100%;
+    overflow: hidden;
+    border-top: 1px solid rgba(201,168,76,0.15);
+    border-bottom: 1px solid rgba(201,168,76,0.15);
+    padding: 14px 0;
+    background: rgba(201,168,76,0.04);
+  }
+
+  .ticker {
+    display: flex;
+    gap: 0;
+    width: max-content;
+    animation: ticker 30s linear infinite;
+  }
+
+  .ticker-item {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    padding: 0 48px;
+    white-space: nowrap;
+  }
+
+  .ticker-item::before {
+    content: '✦';
+    margin-right: 48px;
+    opacity: 0.5;
+  }
+
+  /* ── PROBLEM ── */
+  .section {
+    padding: 100px 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .section-label {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 20px;
+  }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(34px, 5vw, 60px);
+    font-weight: 300;
+    line-height: 1.1;
+    margin-bottom: 24px;
+  }
+
+  .section-title em { font-style: italic; color: var(--gold-light); }
+
+  .section-body {
+    font-size: 15px;
+    color: var(--muted);
+    line-height: 1.9;
+    max-width: 600px;
+  }
+
+  /* problem list */
+  .problem-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1px;
+    background: rgba(201,168,76,0.1);
+    border: 1px solid rgba(201,168,76,0.1);
+    margin-top: 60px;
+  }
+
+  .problem-card {
+    background: var(--dark);
+    padding: 36px 32px;
+    transition: background 0.3s;
+  }
+
+  .problem-card:hover { background: var(--card); }
+
+  .problem-icon {
+    font-size: 28px;
+    margin-bottom: 16px;
+  }
+
+  .problem-card h3 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    letter-spacing: 0.02em;
+  }
+
+  .problem-card p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.7;
+  }
+
+  /* ── WHAT'S INSIDE ── */
+  .inside-section {
+    background: var(--dark);
+    padding: 100px 24px;
+    border-top: 1px solid rgba(201,168,76,0.1);
+    border-bottom: 1px solid rgba(201,168,76,0.1);
+  }
+
+  .inside-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .inside-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    margin-top: 60px;
+  }
+
+  @media (max-width: 768px) {
+    .inside-grid { grid-template-columns: 1fr; gap: 40px; }
+  }
+
+  .inside-visual {
+    position: relative;
+    aspect-ratio: 4/5;
+    max-width: 400px;
+  }
+
+  .inside-visual .phone-mock {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(145deg, #1e1e1e, #111);
+    border-radius: 40px;
+    border: 1px solid rgba(201,168,76,0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 32px 24px 24px;
+    box-shadow: 0 40px 80px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.05);
+    overflow: hidden;
+    position: relative;
+  }
+
+  .phone-mock::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 50%;
+    transform: translateX(-50%);
+    width: 80px; height: 6px;
+    background: #222;
+    border-radius: 0 0 8px 8px;
+  }
+
+  .phone-tiktok-logo {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: var(--white);
+    margin-bottom: 20px;
+    margin-top: 8px;
+  }
+
+  .creator-row {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    animation: fadeIn 0.5s ease both;
+  }
+
+  .creator-row:nth-child(2) { animation-delay: 0.1s; }
+  .creator-row:nth-child(3) { animation-delay: 0.2s; }
+  .creator-row:nth-child(4) { animation-delay: 0.3s; }
+  .creator-row:nth-child(5) { animation-delay: 0.4s; }
+  .creator-row:nth-child(6) { animation-delay: 0.5s; }
+
+  .creator-avatar {
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold), var(--pink));
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+  }
+
+  .creator-info { flex: 1; }
+
+  .creator-name {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 2px;
+  }
+
+  .creator-followers {
+    font-size: 10px;
+    color: var(--muted);
+  }
+
+  .creator-fire {
+    font-size: 13px;
+  }
+
+  .inside-visual-glow {
+    position: absolute;
+    bottom: -40px; right: -40px;
+    width: 200px; height: 200px;
+    background: radial-gradient(circle, rgba(201,168,76,0.2), transparent 65%);
+    pointer-events: none;
+  }
+
+  .benefits-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .benefits-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--white);
+  }
+
+  .benefits-list li::before {
+    content: '✦';
+    color: var(--gold);
+    flex-shrink: 0;
+    margin-top: 3px;
+    font-size: 10px;
+  }
+
+  .benefits-list li strong { color: var(--gold-light); }
+
+  /* ── FOR WHOM ── */
+  .for-whom-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2px;
+    background: rgba(201,168,76,0.08);
+    margin-top: 60px;
+  }
+
+  .for-whom-card {
+    background: var(--black);
+    padding: 40px 28px;
+    text-align: center;
+    transition: background 0.3s, transform 0.3s;
+    cursor: default;
+  }
+
+  .for-whom-card:hover {
+    background: var(--card);
+    transform: translateY(-4px);
+  }
+
+  .for-whom-card .emoji { font-size: 36px; display: block; margin-bottom: 16px; }
+
+  .for-whom-card h3 {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    margin-bottom: 8px;
+  }
+
+  .for-whom-card p { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials-section { padding: 100px 24px; }
+
+  .testimonials-inner { max-width: 1100px; margin: 0 auto; }
+
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 60px;
+  }
+
+  .testimonial-card {
+    background: var(--card);
+    border: 1px solid rgba(201,168,76,0.12);
+    padding: 32px 28px;
+    border-radius: 4px;
+    transition: border-color 0.3s;
+  }
+
+  .testimonial-card:hover { border-color: rgba(201,168,76,0.35); }
+
+  .stars { color: var(--gold); font-size: 13px; margin-bottom: 16px; letter-spacing: 2px; }
+
+  .testimonial-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--white);
+    margin-bottom: 20px;
+  }
+
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .author-avatar {
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold-dim), rgba(232,180,184,0.3));
+    border: 1px solid rgba(201,168,76,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+
+  .author-name { font-size: 13px; font-weight: 600; }
+  .author-role { font-size: 11px; color: var(--muted); }
+
+  /* ── PRICING ── */
+  .pricing-section {
+    padding: 100px 24px;
+    background: var(--dark);
+    border-top: 1px solid rgba(201,168,76,0.1);
+    text-align: center;
+  }
+
+  .pricing-inner { max-width: 500px; margin: 0 auto; }
+
+  .price-card {
+    background: var(--black);
+    border: 1px solid rgba(201,168,76,0.3);
+    border-radius: 4px;
+    padding: 52px 40px;
+    margin-top: 52px;
+    position: relative;
+    box-shadow: 0 0 80px rgba(201,168,76,0.08);
+  }
+
+  .price-card::before {
+    content: 'OFERTA ESPECIAL';
+    position: absolute;
+    top: -14px; left: 50%;
+    transform: translateX(-50%);
+    background: var(--gold);
+    color: #0a0a0a;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    padding: 6px 20px;
+    border-radius: 2px;
+    white-space: nowrap;
+  }
+
+  .price-old {
+    font-size: 16px;
+    color: var(--muted);
+    text-decoration: line-through;
+    margin-bottom: 8px;
+  }
+
+  .price-value {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 80px;
+    font-weight: 300;
+    color: var(--gold-light);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+
+  .price-value sup { font-size: 28px; vertical-align: super; }
+  .price-value sub { font-size: 22px; vertical-align: baseline; color: var(--muted); }
+
+  .price-desc { font-size: 13px; color: var(--muted); margin-bottom: 36px; }
+
+  .price-features {
+    list-style: none;
+    margin-bottom: 40px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .price-features li {
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .price-features li::before {
+    content: '✓';
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 12px;
+  }
+
+  .btn-primary-lg {
+    display: block;
+    background: linear-gradient(135deg, var(--gold), #a87d28);
+    color: #0a0a0a;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 20px 52px;
+    border-radius: 2px;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s, filter 0.2s;
+    box-shadow: 0 0 40px rgba(201,168,76,0.3);
+    text-align: center;
+  }
+
+  .btn-primary-lg:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.08);
+    box-shadow: 0 8px 60px rgba(201,168,76,0.45);
+  }
+
+  .guarantee-tag {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  /* ── FAQ ── */
+  .faq-section { padding: 100px 24px; }
+  .faq-inner { max-width: 700px; margin: 0 auto; }
+
+  .faq-list { margin-top: 52px; }
+
+  .faq-item {
+    border-bottom: 1px solid rgba(201,168,76,0.12);
+  }
+
+  .faq-q {
+    width: 100%;
+    background: none;
+    border: none;
+    color: var(--white);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    text-align: left;
+    padding: 24px 0;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    transition: color 0.2s;
+  }
+
+  .faq-q:hover { color: var(--gold-light); }
+  .faq-q .icon { color: var(--gold); font-size: 18px; transition: transform 0.3s; flex-shrink: 0; }
+  .faq-item.open .faq-q .icon { transform: rotate(45deg); }
+
+  .faq-a {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.8;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.4s;
+  }
+
+  .faq-item.open .faq-a {
+    max-height: 300px;
+    padding-bottom: 20px;
+  }
+
+  /* ── FOOTER CTA ── */
+  .footer-cta {
+    padding: 120px 24px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .footer-cta::before {
+    content: '';
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 800px; height: 800px;
+    background: radial-gradient(circle, rgba(201,168,76,0.08), transparent 60%);
+    pointer-events: none;
+  }
+
+  .footer-cta .section-title { max-width: 700px; margin: 0 auto 20px; }
+
+  .footer-cta .section-body { margin: 0 auto 48px; text-align: center; }
+
+  /* ── REAL FOOTER ── */
+  footer {
+    border-top: 1px solid rgba(201,168,76,0.1);
+    padding: 32px 24px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  footer a { color: var(--gold); text-decoration: none; }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateX(-10px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+
+  @keyframes ticker {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 600px) {
+    .btn-primary { padding: 16px 36px; }
+    .price-card { padding: 48px 24px; }
+    .price-value { font-size: 60px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ══ HERO ══ -->
+<section class="hero">
+  <div class="badge">Produto Digital Exclusivo</div>
+  <p class="hero-eyebrow">A lista que o mercado de moda estava esperando</p>
+  <h1 class="hero-title">
+    <em>Melhores Creators</em>
+    <strong>de Moda Feminina</strong>
+    no TikTok
+  </h1>
+  <p class="hero-sub">
+    Uma seleção cuidadosa das contas que mais vendem, mais engajam e mais crescem — tudo em um único lugar, pronto para você usar agora.
+  </p>
+  <div class="hero-cta-wrap">
+    <a href="https://pay.kiwify.com.br/6zRTtqE" class="btn-primary">Quero a lista agora →</a>
+    <span class="hero-guarantee">🔒 Compra segura &nbsp;|&nbsp; <span>Acesso imediato</span></span>
+  </div>
+</section>
+
+<!-- ══ TICKER ══ -->
+<div class="ticker-wrap">
+  <div class="ticker">
+    <span class="ticker-item">creators validados</span>
+    <span class="ticker-item">alto engajamento</span>
+    <span class="ticker-item">moda feminina</span>
+    <span class="ticker-item">TikTok Shop</span>
+    <span class="ticker-item">parcerias lucrativas</span>
+    <span class="ticker-item">acesso imediato</span>
+    <span class="ticker-item">creators validados</span>
+    <span class="ticker-item">alto engajamento</span>
+    <span class="ticker-item">moda feminina</span>
+    <span class="ticker-item">TikTok Shop</span>
+    <span class="ticker-item">parcerias lucrativas</span>
+    <span class="ticker-item">acesso imediato</span>
+  </div>
+</div>
+
+<!-- ══ PROBLEMA ══ -->
+<section class="section reveal">
+  <span class="section-label">O problema</span>
+  <h2 class="section-title">Você perde horas<br><em>procurando no escuro</em></h2>
+  <p class="section-body">
+    Encontrar bons creators é demorado, arriscado e frustrante. Você não sabe quem realmente converte, quem tem audiência real — e quem vai desperdiçar o seu investimento.
+  </p>
+  <div class="problem-grid">
+    <div class="problem-card">
+      <div class="problem-icon">⏳</div>
+      <h3>Tempo perdido</h3>
+      <p>Horas buscando perfis que podem nem ser relevantes para o seu nicho ou produto.</p>
+    </div>
+    <div class="problem-card">
+      <div class="problem-icon">💸</div>
+      <h3>Dinheiro jogado fora</h3>
+      <p>Investir em creators sem critério resulta em campanhas sem retorno e seguidores falsos.</p>
+    </div>
+    <div class="problem-card">
+      <div class="problem-icon">🎯</div>
+      <h3>Sem foco no nicho</h3>
+      <p>É difícil filtrar quem realmente trabalha com roupa feminina e tem autoridade nisso.</p>
+    </div>
+    <div class="problem-card">
+      <div class="problem-icon">📉</div>
+      <h3>Engajamento baixo</h3>
+      <p>Muitos perfis têm muitos seguidores, mas pouca interação real. Você não sabe quem é quem.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ O QUE TEM DENTRO ══ -->
+<section class="inside-section">
+  <div class="inside-inner">
+    <div class="reveal">
+      <span class="section-label">O que você recebe</span>
+      <h2 class="section-title">Uma lista <em>pronta e curada</em><br>para você usar hoje</h2>
+    </div>
+    <div class="inside-grid">
+      <div class="inside-visual reveal">
+        <div class="phone-mock">
+          <div class="phone-tiktok-logo">TikTok · Moda Feminina</div>
+          <div class="creator-row">
+            <div class="creator-avatar">👗</div>
+            <div class="creator-info">
+              <div class="creator-name">@fashionbyval</div>
+              <div class="creator-followers">1.2M seguidores</div>
+            </div>
+            <div class="creator-fire">🔥</div>
+          </div>
+          <div class="creator-row">
+            <div class="creator-avatar">✨</div>
+            <div class="creator-info">
+              <div class="creator-name">@lookdodia_</div>
+              <div class="creator-followers">890K seguidores</div>
+            </div>
+            <div class="creator-fire">⭐</div>
+          </div>
+          <div class="creator-row">
+            <div class="creator-avatar">👠</div>
+            <div class="creator-info">
+              <div class="creator-name">@modafeminina.br</div>
+              <div class="creator-followers">2.1M seguidores</div>
+            </div>
+            <div class="creator-fire">🔥</div>
+          </div>
+          <div class="creator-row">
+            <div class="creator-avatar">💎</div>
+            <div class="creator-info">
+              <div class="creator-name">@tendenciasday</div>
+              <div class="creator-followers">650K seguidores</div>
+            </div>
+            <div class="creator-fire">✨</div>
+          </div>
+          <div class="creator-row">
+            <div class="creator-avatar">🌸</div>
+            <div class="creator-info">
+              <div class="creator-name">@styleguide.fem</div>
+              <div class="creator-followers">430K seguidores</div>
+            </div>
+            <div class="creator-fire">⭐</div>
+          </div>
+        </div>
+        <div class="inside-visual-glow"></div>
+      </div>
+      <div class="reveal">
+        <ul class="benefits-list">
+          <li><strong>Lista completa de creators</strong> de roupa feminina com alto engajamento e audiência real no TikTok</li>
+          <li><strong>Perfis verificados</strong> e filtrados por nicho — só quem realmente vende e influencia no segmento de moda</li>
+          <li><strong>Dados de alcance</strong> para você ter noção do potencial de cada conta antes de fechar qualquer parceria</li>
+          <li><strong>Acesso imediato</strong> após a compra — sem esperar, sem complicação</li>
+          <li><strong>Economize dezenas de horas</strong> de pesquisa manual e vá direto ao que importa</li>
+          <li>Ideal para usar com <strong>TikTok Shop, dropshipping</strong> e campanhas de marketing de influência</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PARA QUEM É ══ -->
+<section class="section reveal">
+  <span class="section-label">Para quem é</span>
+  <h2 class="section-title">Feito para quem <em>quer resultado</em><br>na moda feminina</h2>
+  <div class="for-whom-grid">
+    <div class="for-whom-card">
+      <span class="emoji">🛍️</span>
+      <h3>Lojistas</h3>
+      <p>Que querem divulgar seus produtos com quem já tem a audiência certa.</p>
+    </div>
+    <div class="for-whom-card">
+      <span class="emoji">📦</span>
+      <h3>Dropshippers</h3>
+      <p>Que precisam de tráfego orgânico e parcerias para escalar vendas.</p>
+    </div>
+    <div class="for-whom-card">
+      <span class="emoji">📱</span>
+      <h3>Social Media</h3>
+      <p>Que gerenciam marcas de moda e buscam parcerias estratégicas.</p>
+    </div>
+    <div class="for-whom-card">
+      <span class="emoji">📈</span>
+      <h3>Empreendedores</h3>
+      <p>Que querem entrar no mercado de moda feminina com o pé direito.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ DEPOIMENTOS ══ -->
+<section class="testimonials-section">
+  <div class="testimonials-inner">
+    <div class="reveal" style="text-align:center; max-width: 600px; margin: 0 auto;">
+      <span class="section-label">Depoimentos</span>
+      <h2 class="section-title">Quem já usou<br><em>não se arrepende</em></h2>
+    </div>
+    <div class="testimonials-grid reveal">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Economizei pelo menos duas semanas de pesquisa. A lista é completa e os perfis são realmente relevantes para moda feminina."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">👩</div>
+          <div>
+            <div class="author-name">Camila R.</div>
+            <div class="author-role">Lojista de moda online</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Usei para fechar parcerias com creators do TikTok Shop e meu produto viralizou em menos de uma semana. Vale cada centavo."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">👩‍💼</div>
+          <div>
+            <div class="author-name">Fernanda M.</div>
+            <div class="author-role">Dropshipping de roupas</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Tinha tentado montar minha própria lista antes, mas era impossível saber quem tinha engajamento real. Isso aqui resolveu o meu problema."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">💁‍♀️</div>
+          <div>
+            <div class="author-name">Juliana S.</div>
+            <div class="author-role">Gestora de tráfego</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PRICING ══ -->
+<section class="pricing-section" id="comprar">
+  <div class="pricing-inner reveal">
+    <span class="section-label">Investimento</span>
+    <h2 class="section-title" style="max-width:400px; margin: 0 auto 8px;">Garanta agora<br><em>por um valor especial</em></h2>
+    <p class="section-body" style="margin: 0 auto; text-align:center;">Acesso imediato após a confirmação do pagamento.</p>
+
+    <div class="price-card">
+      <p class="price-old">De R$ 49,99</p>
+      <div class="price-value"><sup>R$</sup>29<sub>,99</sub></div>
+      <p class="price-desc">Pagamento único · Acesso imediato</p>
+      <ul class="price-features">
+        <li>Lista completa de creators do TikTok</li>
+        <li>Foco exclusivo em moda feminina</li>
+        <li>Perfis com alto engajamento validados</li>
+        <li>Acesso imediato após compra</li>
+        <li>Suporte via plataforma Kiwify</li>
+      </ul>
+      <a href="https://pay.kiwify.com.br/6zRTtqE" class="btn-primary-lg">Comprar agora por R$29,99 →</a>
+      <div class="guarantee-tag">🔒 Pagamento seguro via Kiwify</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FAQ ══ -->
+<section class="faq-section">
+  <div class="faq-inner reveal">
+    <span class="section-label">Dúvidas frequentes</span>
+    <h2 class="section-title">Perguntas<br><em>& respostas</em></h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Como recebo o produto após a compra? <span class="icon">+</span></button>
+        <div class="faq-a">Após a confirmação do pagamento, você recebe acesso imediato ao produto pela plataforma Kiwify. O acesso é enviado para o e-mail cadastrado.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Esse produto serve para minha loja física também? <span class="icon">+</span></button>
+        <div class="faq-a">Sim! Mesmo que você tenha uma loja física, pode usar creators do TikTok para divulgar seus produtos online, gerar tráfego e aumentar vendas nas redes sociais.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Os creators da lista aceitam parcerias pagas? <span class="icon">+</span></button>
+        <div class="faq-a">A lista traz creators que estão ativos e crescendo no TikTok no segmento de moda feminina. A negociação de parcerias é feita diretamente com cada creator.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Posso usar no TikTok Shop? <span class="icon">+</span></button>
+        <div class="faq-a">Absolutamente. A lista foi pensada especialmente para quem trabalha com TikTok Shop, dropshipping e marketing de influência na plataforma.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">E se eu não ficar satisfeita? <span class="icon">+</span></button>
+        <div class="faq-a">A Kiwify garante o suporte de compra. Em caso de dúvidas, entre em contato diretamente pela plataforma.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER CTA ══ -->
+<section class="footer-cta reveal">
+  <h2 class="section-title">Pronta para <em>parar de perder tempo</em><br>e começar a vender mais?</h2>
+  <p class="section-body">Tenha agora acesso à lista mais completa de creators de moda feminina do TikTok.</p>
+  <a href="https://pay.kiwify.com.br/6zRTtqE" class="btn-primary">Quero a lista agora por R$29,99 →</a>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <p>© 2025 · Produto digital distribuído via <a href="https://kiwify.com.br" target="_blank">Kiwify</a> · Todos os direitos reservados.</p>
+</footer>
+
+<script>
+  // FAQ toggle
+  function toggleFaq(btn) {
+    const item = btn.closest('.faq-item');
+    item.classList.toggle('open');
+  }
+
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  reveals.forEach(r => io.observe(r));
+</script>
+</body>
+</html>
